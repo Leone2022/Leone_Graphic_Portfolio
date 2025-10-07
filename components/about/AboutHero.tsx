@@ -34,7 +34,7 @@ export default function AboutHero() {
                 transition={{ duration: 0.6, delay: 0.4 }}
                 className="text-xl text-navy-700 leading-relaxed"
               >
-                I'm a passionate graphic designer with over 5 years of experience 
+                I&apos;m a passionate graphic designer with over 5 years of experience 
                 creating compelling visual stories that connect brands with their audiences. 
                 My approach combines strategic thinking with creative execution to deliver 
                 designs that not only look beautiful but also drive results.
