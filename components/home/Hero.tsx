@@ -1,0 +1,145 @@
+'use client'
+
+import { motion } from 'framer-motion'
+import Link from 'next/link'
+import Image from 'next/image'
+import { ArrowRight, Download } from 'lucide-react'
+
+export default function Hero() {
+  return (
+    <section className="min-h-screen flex items-center justify-center bg-gradient-to-br from-white via-accent-50 to-primary-50 relative overflow-hidden">
+      {/* Background Elements */}
+      <div className="absolute inset-0 overflow-hidden">
+        <div className="absolute -top-40 -right-40 w-80 h-80 bg-electric-200 rounded-full mix-blend-multiply filter blur-xl opacity-60 animate-float"></div>
+        <div className="absolute -bottom-40 -left-40 w-80 h-80 bg-primary-200 rounded-full mix-blend-multiply filter blur-xl opacity-60 animate-float" style={{ animationDelay: '2s' }}></div>
+      </div>
+
+      <div className="container-max section-padding relative z-10">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          {/* Content */}
+          <motion.div
+            initial={{ opacity: 0, y: 50 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8 }}
+            className="space-y-8"
+          >
+            <div className="space-y-4">
+              <motion.p
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6, delay: 0.2 }}
+                className="text-electric-600 font-medium text-lg"
+              >
+                Hello, I'm Leone Chirodza
+              </motion.p>
+              
+              <motion.h1
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6, delay: 0.4 }}
+                className="text-4xl md:text-6xl lg:text-7xl font-display font-bold leading-tight"
+              >
+                <span className="gradient-text">Creative</span>
+                <br />
+                <span className="text-navy-900">Graphics Designer</span>
+              </motion.h1>
+              
+              <motion.p
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6, delay: 0.6 }}
+                className="text-xl text-navy-700 leading-relaxed max-w-2xl"
+              >
+                I craft compelling visual experiences that tell your story and 
+                connect with your audience. From branding to digital design, 
+                I bring ideas to life with creativity and precision.
+              </motion.p>
+            </div>
+
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.8 }}
+              className="flex flex-col sm:flex-row gap-4"
+            >
+              <Link href="/portfolio" className="btn-primary inline-flex items-center gap-2">
+                View My Work
+                <ArrowRight size={20} />
+              </Link>
+              
+              <button className="btn-outline inline-flex items-center gap-2">
+                <Download size={20} />
+                Download Resume
+              </button>
+            </motion.div>
+
+            {/* Stats */}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 1 }}
+              className="grid grid-cols-3 gap-8 pt-8 border-t border-navy-200"
+            >
+              <div className="text-center">
+                <div className="text-3xl font-bold text-navy-900">50+</div>
+                <div className="text-sm text-navy-600">Projects Completed</div>
+              </div>
+              <div className="text-center">
+                <div className="text-3xl font-bold text-navy-900">5+</div>
+                <div className="text-sm text-navy-600">Years Experience</div>
+              </div>
+              <div className="text-center">
+                <div className="text-3xl font-bold text-navy-900">30+</div>
+                <div className="text-sm text-navy-600">Happy Clients</div>
+              </div>
+            </motion.div>
+          </motion.div>
+
+          {/* Hero Image */}
+          <motion.div
+            initial={{ opacity: 0, scale: 0.8 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 0.8, delay: 0.4 }}
+            className="relative"
+          >
+            <div className="relative w-full h-[400px] lg:h-[550px] rounded-2xl overflow-hidden shadow-2xl bg-white">
+              {/* Leone Chirodza Profile Image */}
+              <div className="relative w-full h-full">
+                <Image
+                  src="/images/leone-chirodza-profile.jpg"
+                  alt="Leone Chirodza - Graphic Designer"
+                  fill
+                  className="object-cover object-top scale-105 profile-image"
+                  priority
+                  quality={100}
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                  unoptimized={false}
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-navy-900/50 via-transparent to-transparent"></div>
+                <div className="absolute bottom-6 left-6 text-white">
+                  <h3 className="text-2xl font-display font-bold mb-1">Leone Chirodza</h3>
+                  <p className="text-lg font-medium opacity-90">LeeTec Graph</p>
+                </div>
+              </div>
+            </div>
+            
+            {/* Floating Elements */}
+            <motion.div
+              animate={{ y: [-10, 10, -10] }}
+              transition={{ duration: 4, repeat: Infinity }}
+              className="absolute -top-4 -right-4 w-20 h-20 bg-yellow-400 rounded-full opacity-70"
+            ></motion.div>
+            <motion.div
+              animate={{ y: [10, -10, 10] }}
+              transition={{ duration: 3, repeat: Infinity }}
+              className="absolute -bottom-4 -left-4 w-16 h-16 bg-orange-400 rounded-full opacity-70"
+            ></motion.div>
+          </motion.div>
+        </div>
+      </div>
+    </section>
+  )
+}
+
+
+
