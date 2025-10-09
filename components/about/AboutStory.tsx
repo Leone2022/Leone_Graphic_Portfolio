@@ -6,23 +6,23 @@ import { Heart, Lightbulb, Target, Users } from 'lucide-react'
 const values = [
   {
     icon: Heart,
-    title: 'Passion-Driven',
-    description: 'Every project is approached with genuine enthusiasm and dedication to excellence.'
+    title: 'Passionate',
+    description: 'I love what I do and always put my best effort into every project.'
   },
   {
     icon: Lightbulb,
-    title: 'Creative Innovation',
-    description: 'Constantly exploring new ideas and pushing creative boundaries to deliver unique solutions.'
+    title: 'Always Learning',
+    description: 'I keep learning new technologies and techniques to build better solutions.'
   },
   {
     icon: Target,
     title: 'Results-Focused',
-    description: 'Beautiful design means nothing without measurable impact on your business goals.'
+    description: 'I build things that work well and help businesses achieve their goals.'
   },
   {
     icon: Users,
-    title: 'Collaborative',
-    description: 'The best results come from working closely together throughout the entire process.'
+    title: 'Easy to Work With',
+    description: 'I work closely with clients to make sure they get exactly what they need.'
   }
 ]
 
@@ -41,37 +41,35 @@ export default function AboutStory() {
           >
             <div>
               <h2 className="text-4xl font-display font-bold gradient-text mb-6">
-                My Design Journey
+                My Development Journey
               </h2>
               <div className="space-y-6 text-navy-600 leading-relaxed">
                 <p>
-                  My journey into design began during my college years when I discovered 
-                  the power of visual communication. What started as a hobby quickly became 
-                  a passion, and I knew I had found my calling.
+                  I started learning about computers and programming at Bugema University where I studied 
+                  Software Engineering. I graduated with a GPA of 4.62 and learned how to build websites 
+                  and applications using different programming languages and tools.
                 </p>
                 <p>
-                  Over the past 5 years, I've had the privilege of working with startups, 
-                  established businesses, and non-profit organizations. Each project has 
-                  taught me something new and reinforced my belief that great design can 
-                  truly make a difference.
+                  During my internship at Jarlso Telecom Solutions, I worked on real projects using PHP 
+                  and MySQL. This gave me experience building systems that companies actually use. 
+                  I also learned that combining technical skills with good design makes everything work better.
                 </p>
                 <p>
-                  I believe in the power of collaboration and always strive to understand 
-                  not just what my clients want, but what their audience needs. This 
-                  approach has led to successful partnerships and designs that deliver 
-                  real business results.
+                  I believe technology should solve real problems and make life easier. Whether I'm building 
+                  a website with React or creating graphics for a church event, I always focus on making 
+                  things that people can easily understand and use.
                 </p>
               </div>
             </div>
 
             <div className="grid grid-cols-2 gap-6 pt-8 border-t border-navy-100">
               <div className="text-center">
-                <div className="text-3xl font-bold text-navy-900 mb-2">50+</div>
-                <div className="text-sm text-navy-600">Projects Completed</div>
+                <div className="text-3xl font-bold text-navy-900 mb-2">3+</div>
+                <div className="text-sm text-navy-600">Production Apps</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-navy-900 mb-2">30+</div>
-                <div className="text-sm text-navy-600">Happy Clients</div>
+                <div className="text-3xl font-bold text-navy-900 mb-2">5+</div>
+                <div className="text-sm text-navy-600">Technologies</div>
               </div>
             </div>
           </motion.div>
@@ -97,11 +95,11 @@ export default function AboutStory() {
                   whileInView={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.6, delay: index * 0.1 }}
                   viewport={{ once: true }}
-                  className="flex gap-4 p-6 bg-navy-50 rounded-xl hover:bg-electric-50 transition-colors duration-300"
+                  className="flex gap-4 p-6 bg-navy-50 rounded-xl hover:bg-leetec-50 transition-colors duration-300"
                 >
                   <div className="flex-shrink-0">
-                    <div className="w-12 h-12 bg-electric-100 rounded-lg flex items-center justify-center">
-                      <IconComponent className="w-6 h-6 text-electric-600" />
+                    <div className="w-12 h-12 bg-leetec-100 rounded-lg flex items-center justify-center">
+                      <IconComponent className="w-6 h-6 text-leetec-600" />
                     </div>
                   </div>
                   <div>

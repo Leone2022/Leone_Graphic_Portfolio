@@ -5,6 +5,18 @@ import { Calendar, MapPin, Briefcase } from 'lucide-react'
 
 const experiences = [
   {
+    title: 'Software Engineering Intern',
+    company: 'Jarlso Telecom Solutions',
+    location: 'Kampala, Uganda',
+    period: 'May 2024 - August 2024',
+    description: 'Developed production-ready applications and provided technical solutions for enterprise clients during intensive internship program.',
+    achievements: [
+      'Built production Health & Safety Management System using PHP and MySQL',
+      'Developed two WordPress websites with custom functionality for client projects',
+      'Gained hands-on experience with enterprise software development practices'
+    ]
+  },
+  {
     title: 'Graphics Designer & Social Media Marketing',
     company: 'Merryland High School',
     location: 'Uganda',
@@ -17,13 +29,13 @@ const experiences = [
     ]
   },
   {
-    title: 'Freelance Graphics Designer',
+    title: 'Freelance Web Developer & Graphics Designer',
     company: 'Various Clients',
     location: 'Zimbabwe & Uganda',
     period: '2022 - 2025',
-    description: 'Independent graphics designer providing creative solutions for diverse clients across different industries.',
+    description: 'Independent developer and designer providing creative solutions and web development services for diverse clients across different industries.',
     achievements: [
-      'Designed Melfort Camp Meeting 2025 branding including T-shirts and preacher posters',
+      'Built React-based Melfort Camp Meeting Speaker Schedule App with TypeScript',
       'Developed flyers and marketing materials for Brb Homes (Airbnb business)',
       'Created posters and promotional materials for Highlands SDA Church events'
     ]
@@ -45,8 +57,8 @@ export default function Experience() {
             Professional Experience
           </h2>
           <p className="text-xl text-navy-600 max-w-3xl mx-auto">
-            My career journey has been shaped by diverse experiences across 
-            different design disciplines and company cultures.
+            My career journey combines software engineering expertise with creative design skills, 
+            providing unique solutions that bridge technical excellence and visual appeal.
           </p>
         </motion.div>
 
@@ -63,7 +75,7 @@ export default function Experience() {
               <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
                 {/* Timeline & Basic Info */}
                 <div className="space-y-4">
-                  <div className="flex items-center gap-2 text-electric-600 font-medium">
+                  <div className="flex items-center gap-2 text-leetec-600 font-medium">
                     <Briefcase size={20} />
                     <span>{exp.title}</span>
                   </div>
@@ -97,7 +109,7 @@ export default function Experience() {
                     <ul className="space-y-2">
                       {exp.achievements.map((achievement, achIndex) => (
                         <li key={achIndex} className="flex items-start gap-3">
-                          <div className="w-2 h-2 bg-electric-400 rounded-full mt-2 flex-shrink-0"></div>
+                          <div className="w-2 h-2 bg-leetec-400 rounded-full mt-2 flex-shrink-0"></div>
                           <span className="text-navy-600">{achievement}</span>
                         </li>
                       ))}
@@ -109,7 +121,7 @@ export default function Experience() {
               {/* Timeline Connector */}
               {index < experiences.length - 1 && (
                 <div className="absolute -bottom-4 left-1/2 transform -translate-x-1/2">
-                  <div className="w-8 h-8 bg-electric-400 rounded-full flex items-center justify-center">
+                  <div className="w-8 h-8 bg-leetec-400 rounded-full flex items-center justify-center">
                     <div className="w-3 h-3 bg-white rounded-full"></div>
                   </div>
                 </div>

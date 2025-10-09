@@ -8,9 +8,9 @@ const education = [
     degree: 'Bachelor of Science in Software Engineering',
     school: 'Bugema University',
     location: 'Uganda',
-    period: 'August 2022 - November 2025',
-    honors: 'In Progress',
-    description: 'Comprehensive software engineering education covering programming, system design, and software development methodologies.'
+    period: 'August 2022 - June 2025',
+    honors: 'GPA: 4.62/5.0 | First-Class Honors',
+    description: 'Comprehensive software engineering education covering programming, system design, and software development methodologies with strong focus on modern web technologies.'
   },
   {
     degree: 'Bachelor of Theology',
@@ -19,29 +19,21 @@ const education = [
     period: 'Completed: May 2022',
     honors: 'First Class Honors - GPA 4.81/5.0',
     description: 'Advanced theological studies with focus on pastoral ministry, biblical interpretation, and spiritual leadership.'
-  },
-  {
-    degree: 'High School Certificate',
-    school: 'Central Secondary School, Brits',
-    location: 'South Africa',
-    period: 'Completed: November 2018',
-    honors: null,
-    description: 'Secondary education foundation with comprehensive academic preparation.'
   }
 ]
 
 const certifications = [
   {
-    name: 'Pastor\'s Leadership Certificate',
-    issuer: 'Bugema University',
-    year: '2022',
-    description: 'Team leadership and communication skills, pastoral ministry training'
-  },
-  {
     name: 'CCNA Cisco Certification',
     issuer: 'Cisco Academy',
     year: '2022',
     description: 'Network fundamentals and IT infrastructure expertise'
+  },
+  {
+    name: 'Pastor\'s Leadership Certificate',
+    issuer: 'Bugema University',
+    year: '2022',
+    description: 'Team leadership and communication skills, pastoral ministry training'
   }
 ]
 
@@ -60,8 +52,8 @@ export default function Education() {
             Education & Certifications
           </h2>
           <p className="text-xl text-navy-600 max-w-3xl mx-auto">
-            Continuous learning and professional development have been key to 
-            staying current with design trends and technologies.
+            Strong academic foundation in software engineering combined with continuous learning 
+            to stay current with modern web development technologies and best practices.
           </p>
         </motion.div>
 
@@ -69,7 +61,7 @@ export default function Education() {
           {/* Education */}
           <div className="space-y-8">
             <h3 className="text-2xl font-semibold text-navy-900 flex items-center gap-3">
-              <GraduationCap className="text-electric-500" />
+              <GraduationCap className="text-leetec-500" />
               Education
             </h3>
             
@@ -88,7 +80,7 @@ export default function Education() {
                       <h4 className="text-lg font-semibold text-navy-900">
                         {edu.degree}
                       </h4>
-                      <p className="text-electric-600 font-medium">{edu.school}</p>
+                      <p className="text-leetec-600 font-medium">{edu.school}</p>
                       <p className="text-sm text-navy-500">{edu.location}</p>
                     </div>
                     <div className="text-right">
@@ -97,7 +89,7 @@ export default function Education() {
                         {edu.period}
                       </div>
                       {edu.honors && (
-                        <div className="flex items-center gap-1 text-sm text-electric-600">
+                        <div className="flex items-center gap-1 text-sm text-leetec-600">
                           <Award size={14} />
                           {edu.honors}
                         </div>
@@ -116,7 +108,7 @@ export default function Education() {
           {/* Certifications */}
           <div className="space-y-8">
             <h3 className="text-2xl font-semibold text-navy-900 flex items-center gap-3">
-              <BookOpen className="text-electric-500" />
+              <BookOpen className="text-leetec-500" />
               Certifications
             </h3>
             
@@ -135,7 +127,7 @@ export default function Education() {
                       <h4 className="text-lg font-semibold text-navy-900">
                         {cert.name}
                       </h4>
-                      <p className="text-electric-600 font-medium">{cert.issuer}</p>
+                      <p className="text-leetec-600 font-medium">{cert.issuer}</p>
                     </div>
                     <span className="text-sm text-navy-500 bg-navy-100 px-3 py-1 rounded-full">
                       {cert.year}

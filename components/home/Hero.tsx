@@ -7,11 +7,11 @@ import { ArrowRight, Download } from 'lucide-react'
 
 export default function Hero() {
   return (
-    <section className="min-h-screen flex items-center justify-center bg-gradient-to-br from-white via-accent-50 to-primary-50 relative overflow-hidden">
+    <section className="min-h-screen flex items-center justify-center bg-gradient-to-br from-white via-leetec-50 to-navy-50 relative overflow-hidden">
       {/* Background Elements */}
       <div className="absolute inset-0 overflow-hidden">
-        <div className="absolute -top-40 -right-40 w-80 h-80 bg-electric-200 rounded-full mix-blend-multiply filter blur-xl opacity-60 animate-float"></div>
-        <div className="absolute -bottom-40 -left-40 w-80 h-80 bg-primary-200 rounded-full mix-blend-multiply filter blur-xl opacity-60 animate-float" style={{ animationDelay: '2s' }}></div>
+        <div className="absolute -top-40 -right-40 w-80 h-80 bg-leetec-200 rounded-full mix-blend-multiply filter blur-xl opacity-60 animate-float"></div>
+        <div className="absolute -bottom-40 -left-40 w-80 h-80 bg-navy-200 rounded-full mix-blend-multiply filter blur-xl opacity-60 animate-float" style={{ animationDelay: '2s' }}></div>
       </div>
 
       <div className="container-max section-padding relative z-10">
@@ -28,7 +28,7 @@ export default function Hero() {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: 0.2 }}
-                className="text-electric-600 font-medium text-lg"
+                className="text-leetec-600 font-medium text-lg"
               >
                 Hello, I'm Leone Chirodza
               </motion.p>
@@ -39,9 +39,9 @@ export default function Hero() {
                 transition={{ duration: 0.6, delay: 0.4 }}
                 className="text-4xl md:text-6xl lg:text-7xl font-display font-bold leading-tight"
               >
-                <span className="gradient-text">Creative</span>
+                <span className="text-leetec-500">Full-Stack Web</span>
                 <br />
-                <span className="text-navy-900">Graphics Designer</span>
+                <span className="text-navy-900">& Graphics Designer</span>
               </motion.h1>
               
               <motion.p
@@ -50,9 +50,10 @@ export default function Hero() {
                 transition={{ duration: 0.6, delay: 0.6 }}
                 className="text-xl text-navy-700 leading-relaxed max-w-2xl"
               >
-                I craft compelling visual experiences that tell your story and 
-                connect with your audience. From branding to digital design, 
-                I bring ideas to life with creativity and precision.
+                I build websites and create graphics that help businesses grow. 
+                With experience in React, TypeScript, C#/ASP.NET, and PHP, I make 
+                websites that work well and look great. I also design logos, flyers, 
+                and marketing materials that catch people's attention.
               </motion.p>
             </div>
 
@@ -81,16 +82,16 @@ export default function Hero() {
               className="grid grid-cols-3 gap-8 pt-8 border-t border-navy-200"
             >
               <div className="text-center">
-                <div className="text-3xl font-bold text-navy-900">50+</div>
-                <div className="text-sm text-navy-600">Projects Completed</div>
+                <div className="text-3xl font-bold text-navy-900">3+</div>
+                <div className="text-sm text-navy-600">Production Apps</div>
+              </div>
+              <div className="text-center">
+                <div className="text-3xl font-bold text-navy-900">4.62</div>
+                <div className="text-sm text-navy-600">GPA (BSc SE)</div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold text-navy-900">5+</div>
-                <div className="text-sm text-navy-600">Years Experience</div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold text-navy-900">30+</div>
-                <div className="text-sm text-navy-600">Happy Clients</div>
+                <div className="text-sm text-navy-600">Technologies</div>
               </div>
             </motion.div>
           </motion.div>
@@ -118,7 +119,7 @@ export default function Hero() {
                 <div className="absolute inset-0 bg-gradient-to-t from-navy-900/50 via-transparent to-transparent"></div>
                 <div className="absolute bottom-6 left-6 text-white">
                   <h3 className="text-2xl font-display font-bold mb-1">Leone Chirodza</h3>
-                  <p className="text-lg font-medium opacity-90">LeeTec Graph</p>
+                  <p className="text-lg font-medium opacity-90">Full-Stack Developer</p>
                 </div>
               </div>
             </div>
@@ -127,12 +128,12 @@ export default function Hero() {
             <motion.div
               animate={{ y: [-10, 10, -10] }}
               transition={{ duration: 4, repeat: Infinity }}
-              className="absolute -top-4 -right-4 w-20 h-20 bg-yellow-400 rounded-full opacity-70"
+              className="absolute -top-4 -right-4 w-20 h-20 bg-leetec-400 rounded-full opacity-70"
             ></motion.div>
             <motion.div
               animate={{ y: [10, -10, 10] }}
               transition={{ duration: 3, repeat: Infinity }}
-              className="absolute -bottom-4 -left-4 w-16 h-16 bg-orange-400 rounded-full opacity-70"
+              className="absolute -bottom-4 -left-4 w-16 h-16 bg-silver-400 rounded-full opacity-70"
             ></motion.div>
           </motion.div>
         </div>

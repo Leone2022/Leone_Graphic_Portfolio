@@ -1,7 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { Mail, Phone, MapPin, Clock, Instagram, Linkedin, ExternalLink } from 'lucide-react'
+import { Mail, Phone, MapPin, Clock, Instagram, Linkedin, ExternalLink, Github } from 'lucide-react'
 
 const contactDetails = [
   {
@@ -14,23 +14,9 @@ const contactDetails = [
   {
     icon: Phone,
     title: 'Phone',
-    value: '+27 72 868 9669',
-    href: 'tel:+27728689669',
-    description: 'Call me during business hours'
-  },
-  {
-    icon: Phone,
-    title: 'WhatsApp',
-    value: '+256 77 169 1101',
-    href: 'https://wa.me/256771691101',
-    description: 'Message me on WhatsApp'
-  },
-  {
-    icon: Phone,
-    title: 'Zimbabwe',
-    value: '+263 784 031 310',
+    value: '+263 78 403 1310',
     href: 'tel:+263784031310',
-    description: 'Zimbabwe number'
+    description: 'Call me during business hours'
   },
   {
     icon: MapPin,
@@ -43,10 +29,10 @@ const contactDetails = [
 
 const socialLinks = [
   {
-    name: 'Instagram',
-    icon: Instagram,
-    href: 'https://instagram.com/leonechirodza',
-    color: 'hover:text-pink-500'
+    name: 'GitHub',
+    icon: Github,
+    href: 'https://github.com/Leone2022',
+    color: 'hover:text-gray-600'
   },
   {
     name: 'LinkedIn',
@@ -55,25 +41,25 @@ const socialLinks = [
     color: 'hover:text-blue-600'
   },
   {
-    name: 'Facebook',
-    icon: ExternalLink,
-    href: 'https://facebook.com/leonechirodza',
-    color: 'hover:text-blue-500'
+    name: 'Instagram',
+    icon: Instagram,
+    href: 'https://instagram.com/leonechirodza',
+    color: 'hover:text-pink-500'
   }
 ]
 
 const faqs = [
   {
-    question: 'What\'s your typical project timeline?',
-    answer: 'Project timelines vary depending on scope, but most branding projects take 2-4 weeks, while web design projects typically take 4-8 weeks.'
+    question: 'How long do projects take?',
+    answer: 'It depends on what you need. Simple websites take 2-4 weeks, complex systems take 6-12 weeks, and graphics projects usually take 1-2 weeks.'
   },
   {
-    question: 'Do you work with international clients?',
-    answer: 'Absolutely! I work with clients worldwide and am comfortable with remote collaboration across different time zones.'
+    question: 'Do you work with clients far away?',
+    answer: 'Yes! I work with clients all over the world and am comfortable working remotely and communicating online.'
   },
   {
-    question: 'What\'s your design process like?',
-    answer: 'I follow a collaborative approach: discovery, research, concept development, design execution, and refinement based on your feedback.'
+    question: 'What tools do you use?',
+    answer: 'For websites: React, TypeScript, C#/ASP.NET, PHP, MySQL. For graphics: Adobe Illustrator, Photoshop. I use modern tools and best practices.'
   }
 ]
 
@@ -106,8 +92,8 @@ export default function ContactInfo() {
                     viewport={{ once: true }}
                     className="flex items-start gap-4 p-4 bg-white rounded-xl hover:shadow-md transition-shadow duration-300"
                   >
-                    <div className="flex-shrink-0 w-12 h-12 bg-electric-100 rounded-lg flex items-center justify-center">
-                      <IconComponent className="w-6 h-6 text-electric-600" />
+                    <div className="flex-shrink-0 w-12 h-12 bg-leetec-100 rounded-lg flex items-center justify-center">
+                      <IconComponent className="w-6 h-6 text-leetec-600" />
                     </div>
                     <div>
                       <h3 className="font-semibold text-navy-900 mb-1">
@@ -116,12 +102,12 @@ export default function ContactInfo() {
                       {detail.href !== '#' ? (
                         <a
                           href={detail.href}
-                          className="text-electric-600 hover:text-electric-700 font-medium transition-colors duration-300"
+                          className="text-leetec-600 hover:text-leetec-700 font-medium transition-colors duration-300"
                         >
                           {detail.value}
                         </a>
                       ) : (
-                        <span className="text-electric-600 font-medium">
+                        <span className="text-leetec-600 font-medium">
                           {detail.value}
                         </span>
                       )}
@@ -195,7 +181,7 @@ export default function ContactInfo() {
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.4 }}
             viewport={{ once: true }}
-            className="bg-gradient-to-br from-electric-500 to-navy-600 rounded-2xl p-8 text-white text-center"
+            className="bg-gradient-to-br from-leetec-500 to-navy-600 rounded-2xl p-8 text-white text-center"
           >
             <h3 className="text-2xl font-display font-bold mb-4">
               Ready to Start Your Project?
@@ -204,7 +190,7 @@ export default function ContactInfo() {
               Let's discuss your vision and create something amazing together.
             </p>
             <a
-              href="mailto:hello@leone.design"
+              href="mailto:leonechirodza@gmail.com"
               className="bg-white text-navy-900 px-6 py-3 rounded-lg font-medium hover:bg-navy-50 transition-colors duration-300 inline-flex items-center gap-2"
             >
               <Mail size={20} />

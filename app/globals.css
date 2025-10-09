@@ -16,15 +16,15 @@
 
 @layer components {
   .btn-primary {
-    @apply bg-canva-500 hover:bg-canva-600 text-white px-6 py-3 rounded-lg font-medium transition-all duration-300 transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-canva-400 focus:ring-offset-2;
+    @apply bg-leetec-500 hover:bg-leetec-600 text-white px-6 py-3 rounded-lg font-medium transition-all duration-300 transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-leetec-400 focus:ring-offset-2;
   }
   
   .btn-secondary {
-    @apply bg-primary-600 hover:bg-primary-700 text-white px-6 py-3 rounded-lg font-medium transition-all duration-300 transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-primary-400 focus:ring-offset-2;
+    @apply bg-navy-900 hover:bg-navy-800 text-white px-6 py-3 rounded-lg font-medium transition-all duration-300 transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-navy-400 focus:ring-offset-2;
   }
   
   .btn-outline {
-    @apply border-2 border-canva-500 text-canva-500 hover:bg-canva-500 hover:text-white px-6 py-3 rounded-lg font-medium transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-canva-400 focus:ring-offset-2;
+    @apply border-2 border-leetec-500 text-leetec-500 hover:bg-leetec-500 hover:text-white px-6 py-3 rounded-lg font-medium transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-leetec-400 focus:ring-offset-2;
   }
   
   .section-padding {
@@ -36,7 +36,7 @@
   }
   
   .gradient-text {
-    @apply bg-gradient-to-r from-navy-900 via-canva-500 via-yellow-500 to-orange-500 bg-clip-text text-transparent;
+    @apply bg-gradient-to-r from-leetec-500 via-leetec-600 to-leetec-700 bg-clip-text text-transparent;
   }
   
   .card-hover {

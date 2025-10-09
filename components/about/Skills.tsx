@@ -4,30 +4,30 @@ import { motion } from 'framer-motion'
 
 const skillCategories = [
   {
-    title: 'Design Software',
+    title: 'Frontend Development',
     skills: [
-      { name: 'Adobe Creative Suite', level: 95 },
-      { name: 'Figma', level: 90 },
-      { name: 'Sketch', level: 85 },
-      { name: 'InVision', level: 80 }
+      { name: 'React & TypeScript', level: 95 },
+      { name: 'JavaScript (ES6+)', level: 90 },
+      { name: 'HTML5 & CSS3', level: 92 },
+      { name: 'Responsive Design', level: 88 }
     ]
   },
   {
-    title: 'Design Skills',
+    title: 'Backend Development',
     skills: [
-      { name: 'Brand Identity', level: 95 },
-      { name: 'UI/UX Design', level: 90 },
-      { name: 'Typography', level: 92 },
-      { name: 'Color Theory', level: 88 }
+      { name: 'C# & ASP.NET Framework', level: 90 },
+      { name: 'PHP & MySQL', level: 85 },
+      { name: 'RESTful API Development', level: 88 },
+      { name: 'SQL Server 2019', level: 82 }
     ]
   },
   {
-    title: 'Technical Skills',
+    title: 'Design & Tools',
     skills: [
-      { name: 'HTML/CSS', level: 85 },
-      { name: 'Responsive Design', level: 90 },
-      { name: 'Prototyping', level: 88 },
-      { name: 'Print Production', level: 85 }
+      { name: 'Adobe Illustrator & Photoshop', level: 90 },
+      { name: 'WordPress Development', level: 85 },
+      { name: 'Git & GitHub', level: 88 },
+      { name: 'Visual Studio', level: 92 }
     ]
   }
 ]
@@ -47,8 +47,8 @@ export default function Skills() {
             Skills & Expertise
           </h2>
           <p className="text-xl text-navy-600 max-w-3xl mx-auto">
-            A comprehensive skill set built through years of experience and 
-            continuous learning in the ever-evolving design landscape.
+            A comprehensive technical skill set built through hands-on development experience 
+            and continuous learning in modern web technologies and software engineering.
           </p>
         </motion.div>
 
@@ -98,7 +98,7 @@ export default function Skills() {
                           ease: "easeOut"
                         }}
                         viewport={{ once: true }}
-                        className="bg-gradient-to-r from-electric-400 to-electric-600 h-2 rounded-full"
+                        className="bg-gradient-to-r from-leetec-400 to-leetec-600 h-2 rounded-full"
                       />
                     </div>
                   </motion.div>

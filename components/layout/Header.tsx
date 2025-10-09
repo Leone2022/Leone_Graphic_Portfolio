@@ -50,9 +50,9 @@ export default function Header() {
               <Link
                 key={item.name}
                 href={item.href}
-                className={`font-medium transition-colors duration-300 hover:text-canva-500 ${
+                className={`font-medium transition-colors duration-300 hover:text-leetec-500 ${
                   pathname === item.href
-                    ? 'text-canva-500'
+                    ? 'text-leetec-500'
                     : 'text-navy-900'
                 }`}
               >
@@ -64,7 +64,7 @@ export default function Header() {
           {/* Mobile menu button */}
           <button
             onClick={() => setIsOpen(!isOpen)}
-            className="md:hidden p-2 text-navy-900 hover:text-canva-500 transition-colors duration-300"
+            className="md:hidden p-2 text-navy-900 hover:text-leetec-500 transition-colors duration-300"
             aria-label="Toggle menu"
           >
             {isOpen ? <X size={24} /> : <Menu size={24} />}
@@ -80,9 +80,9 @@ export default function Header() {
                   key={item.name}
                   href={item.href}
                   onClick={() => setIsOpen(false)}
-                  className={`font-medium transition-colors duration-300 hover:text-canva-500 ${
+                  className={`font-medium transition-colors duration-300 hover:text-leetec-500 ${
                     pathname === item.href
-                      ? 'text-canva-500'
+                      ? 'text-leetec-500'
                       : 'text-navy-900'
                   }`}
                 >

@@ -1,19 +1,21 @@
 import Link from 'next/link'
-import { Mail, Phone, MapPin, Instagram, Linkedin, ExternalLink } from 'lucide-react'
+import { Mail, Phone, MapPin, Instagram, Linkedin, ExternalLink, Github } from 'lucide-react'
 import { SocialLink } from '@/types'
 
 const socialLinks: SocialLink[] = [
-  { name: 'Instagram', url: 'https://instagram.com/leone_design', icon: 'Instagram' },
-  { name: 'LinkedIn', url: 'https://linkedin.com/in/leone-designer', icon: 'Linkedin' },
-  { name: 'Behance', url: 'https://behance.net/leone', icon: 'ExternalLink' },
+  { name: 'GitHub', url: 'https://github.com/Leone2022', icon: 'Github' },
+  { name: 'LinkedIn', url: 'https://linkedin.com/in/leonechirodza', icon: 'Linkedin' },
+  { name: 'Instagram', url: 'https://instagram.com/leonechirodza', icon: 'Instagram' },
 ]
 
 const getSocialIcon = (iconName: string) => {
   switch (iconName) {
-    case 'Instagram':
-      return <Instagram size={20} />
+    case 'Github':
+      return <Github size={20} />
     case 'Linkedin':
       return <Linkedin size={20} />
+    case 'Instagram':
+      return <Instagram size={20} />
     case 'ExternalLink':
       return <ExternalLink size={20} />
     default:
@@ -32,31 +34,30 @@ export default function Footer() {
               Leone Chirodza
             </h3>
             <p className="text-navy-300 leading-relaxed">
-              Creative graphic designer passionate about crafting visual stories 
-              that inspire and connect with audiences worldwide.
+              Full-Stack Web Developer and Graphics Designer passionate about creating 
+              innovative solutions that combine technical excellence with visual appeal.
             </p>
           </div>
 
           {/* Contact Info */}
           <div className="space-y-4">
-            <h4 className="text-lg font-semibold text-canva-500">
+            <h4 className="text-lg font-semibold text-leetec-500">
               Get in Touch
             </h4>
             <div className="space-y-3">
               <div className="flex items-center space-x-3 text-navy-300">
-                <Mail size={18} className="text-canva-500" />
+                <Mail size={18} className="text-leetec-500" />
                 <span>leonechirodza@gmail.com</span>
               </div>
               <div className="flex items-center space-x-3 text-navy-300">
-                <Phone size={18} className="text-canva-500" />
+                <Phone size={18} className="text-leetec-500" />
                 <div>
-                  <div>+27 72 868 9669</div>
-                  <div>+256 77 169 1101 (WhatsApp)</div>
-                  <div>+263 784 031 310 (Zimbabwe)</div>
+                  <div>+263 78 403 1310</div>
+                  <div>Harare, Zimbabwe</div>
                 </div>
               </div>
               <div className="flex items-center space-x-3 text-navy-300">
-                <MapPin size={18} className="text-canva-500" />
+                <MapPin size={18} className="text-leetec-500" />
                 <span>Harare Zimbabwe</span>
               </div>
             </div>
@@ -64,7 +65,7 @@ export default function Footer() {
 
           {/* Social Links */}
           <div className="space-y-4">
-            <h4 className="text-lg font-semibold text-electric-500">
+            <h4 className="text-lg font-semibold text-leetec-500">
               Follow Me
             </h4>
             <div className="flex space-x-4">
@@ -74,7 +75,7 @@ export default function Footer() {
                   href={link.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="p-3 bg-navy-800 rounded-lg hover:bg-canva-500 transition-colors duration-300 group"
+                  className="p-3 bg-navy-800 rounded-lg hover:bg-leetec-500 transition-colors duration-300 group"
                   aria-label={link.name}
                 >
                   <span className="text-navy-300 group-hover:text-white transition-colors duration-300">
@@ -94,13 +95,13 @@ export default function Footer() {
           <div className="flex space-x-6 text-sm">
             <Link
               href="/privacy"
-              className="text-navy-400 hover:text-canva-500 transition-colors duration-300"
+              className="text-navy-400 hover:text-leetec-500 transition-colors duration-300"
             >
               Privacy Policy
             </Link>
             <Link
               href="/terms"
-              className="text-navy-400 hover:text-canva-500 transition-colors duration-300"
+              className="text-navy-400 hover:text-leetec-500 transition-colors duration-300"
             >
               Terms of Service
             </Link>

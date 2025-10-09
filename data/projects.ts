@@ -3,164 +3,110 @@ import { Project } from '@/types'
 export const projects: Project[] = [
   {
     id: '1',
-    title: 'Zenith Brand Identity',
-    description: 'Complete brand identity design for a tech startup including logo, color palette, typography, and comprehensive brand guidelines.',
-    category: 'branding',
-    image: 'https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&h=400&fit=crop',
+    title: 'Bugema University Hostel Management System',
+    description: 'A complete system for managing student accommodation at Bugema University. Students can apply for rooms, pay fees, and track their applications. Administrators can manage rooms, payments, and student records. Built with C# and ASP.NET.',
+    category: 'web-development',
+    image: '/images/certificate-placeholder.jpg',
     images: [
-      'https://images.unsplash.com/photo-1561070791-2526d30994b5?w=800&h=600&fit=crop',
-      'https://images.unsplash.com/photo-1558655146-d09347e92766?w=800&h=600&fit=crop',
-      'https://images.unsplash.com/photo-1586953208448-b95a79798f07?w=800&h=600&fit=crop'
+      '/images/certificate-placeholder.jpg',
+      '/images/flyer-placeholder.jpg',
+      '/images/logo-placeholder.jpg'
     ],
-    tags: ['Branding', 'Logo Design', 'Identity', 'Guidelines'],
+    tags: ['C#', 'ASP.NET', 'SQL Server 2019', 'University System'],
     year: 2024,
-    client: 'Zenith Tech',
-    url: 'https://zenithtech.com'
+    client: 'Bugema University',
+    url: 'https://github.com/Leone2022/HostelManagementSystem'
   },
   {
     id: '2',
-    title: 'EcoLife Website Design',
-    description: 'Modern, sustainable web design for an environmental organization with focus on user experience and accessibility.',
-    category: 'web-design',
-    image: 'https://images.unsplash.com/photo-1547658719-da2b51169166?w=600&h=400&fit=crop',
+    title: 'Jarlso Health & Safety Management System',
+    description: 'A system for tracking workplace safety incidents and managing compliance. Workers can report incidents quickly, managers can track safety metrics, and the system helps ensure workplace safety standards are met. Built with PHP and MySQL.',
+    category: 'web-development',
+    image: '/images/certificate-placeholder.jpg',
     images: [
-      'https://images.unsplash.com/photo-1547658719-da2b51169166?w=800&h=600&fit=crop',
-      'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=600&fit=crop',
-      'https://images.unsplash.com/photo-1551650975-87deedd944c3?w=800&h=600&fit=crop'
+      '/images/certificate-placeholder.jpg',
+      '/images/flyer-placeholder.jpg',
+      '/images/logo-placeholder.jpg'
     ],
-    tags: ['Web Design', 'UI/UX', 'Sustainability', 'Responsive'],
+    tags: ['PHP', 'MySQL', 'Safety Management', 'Company System'],
     year: 2024,
-    client: 'EcoLife Foundation'
+    client: 'Jarlso Telecom Solutions',
+    url: 'https://github.com/Leone2022/FINAL_Jarlso_health_safety'
   },
   {
     id: '3',
-    title: 'Artisan Coffee Packaging',
-    description: 'Premium packaging design series for specialty coffee blends with hand-drawn illustrations and sustainable materials.',
-    category: 'packaging',
-    image: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=600&h=400&fit=crop',
+    title: 'Melfort Camp Meeting Speaker Schedule App',
+    description: 'A website for managing and displaying speaker schedules for camp meetings. Organizers can update schedules, and attendees can see who is speaking when. The app updates in real-time so everyone always has the latest information. Built with React and TypeScript.',
+    category: 'web-development',
+    image: '/images/flyer-placeholder.jpg',
     images: [
-      'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=800&h=600&fit=crop',
-      'https://images.unsplash.com/photo-1587734195503-904fca47e0d9?w=800&h=600&fit=crop',
-      'https://images.unsplash.com/photo-1610889556528-9a770e32642f?w=800&h=600&fit=crop'
+      '/images/flyer-placeholder.jpg',
+      '/images/certificate-placeholder.jpg',
+      '/images/logo-placeholder.jpg'
     ],
-    tags: ['Packaging', 'Illustration', 'Print', 'Sustainable'],
-    year: 2023,
-    client: 'Artisan Roasters'
+    tags: ['React', 'TypeScript', 'Event Management', 'Church App'],
+    year: 2024,
+    client: 'Melfort Camp Meeting',
+    url: 'https://melfort-committee-5n1gzvdby-leones-projects-21d2c9cc.vercel.app/'
   },
   {
     id: '4',
-    title: 'Digital Art Collection',
-    description: 'A series of digital illustrations exploring themes of technology and nature, created for various editorial publications.',
-    category: 'illustration',
-    image: 'https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=600&h=400&fit=crop',
+    title: 'Merryland High School Branding',
+    description: 'I designed all the visual materials for Merryland High School including certificates, business cards, banners, and posters. The designs help the school look professional and organized for events and official documents.',
+    category: 'graphics-design',
+    image: '/images/certificate-placeholder.jpg',
     images: [
-      'https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=800&h=600&fit=crop',
-      'https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=800&h=600&fit=crop',
-      'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800&h=600&fit=crop'
+      '/images/certificate-placeholder.jpg',
+      '/images/flyer-placeholder.jpg',
+      '/images/logo-placeholder.jpg'
     ],
-    tags: ['Digital Art', 'Editorial', 'Concept Art', 'Nature'],
+    tags: ['School Branding', 'Certificates', 'Business Cards', 'Educational'],
     year: 2024,
-    client: 'Various Publications'
+    client: 'Merryland High School'
   },
   {
     id: '5',
-    title: 'FinTech Mobile App',
-    description: 'Clean and intuitive mobile app design for a financial technology startup focusing on cryptocurrency trading.',
-    category: 'web-design',
-    image: 'https://images.unsplash.com/photo-1551650975-87deedd944c3?w=600&h=400&fit=crop',
+    title: 'Melfort Camp Meeting 2025 Branding',
+    description: 'I created all the visual materials for Melfort Camp Meeting 2025 including T-shirt designs, preacher posters, and promotional materials. The designs helped create a cohesive look for the entire event and made it easy for people to identify with the camp meeting.',
+    category: 'graphics-design',
+    image: '/images/flyer-placeholder.jpg',
     images: [
-      'https://images.unsplash.com/photo-1551650975-87deedd944c3?w=800&h=600&fit=crop',
-      'https://images.unsplash.com/photo-1563986768609-322da13575f3?w=800&h=600&fit=crop',
-      'https://images.unsplash.com/photo-1559526324-4b87b5e36e44?w=800&h=600&fit=crop'
+      '/images/flyer-placeholder.jpg',
+      '/images/certificate-placeholder.jpg',
+      '/images/logo-placeholder.jpg'
     ],
-    tags: ['Mobile App', 'FinTech', 'UI/UX', 'Cryptocurrency'],
-    year: 2024,
-    client: 'CryptoFlow'
+    tags: ['Church Event', 'T-shirt Design', 'Posters', 'Event Branding'],
+    year: 2025,
+    client: 'Melfort Camp Meeting'
   },
   {
     id: '6',
-    title: 'Wellness Brand Identity',
-    description: 'Holistic brand identity for a wellness center including logo, stationery, and marketing materials with calming aesthetics.',
-    category: 'branding',
-    image: 'https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=600&h=400&fit=crop',
+    title: 'Brb Homes Real Estate Marketing',
+    description: 'I designed flyers and marketing materials for Brb Homes Airbnb business. The designs show property information clearly and attractively, helping potential guests understand what makes each property special.',
+    category: 'graphics-design',
+    image: '/images/flyer-placeholder.jpg',
     images: [
-      'https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=800&h=600&fit=crop',
-      'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&h=600&fit=crop',
-      'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&h=600&fit=crop'
+      '/images/flyer-placeholder.jpg',
+      '/images/certificate-placeholder.jpg',
+      '/images/logo-placeholder.jpg'
     ],
-    tags: ['Wellness', 'Branding', 'Holistic', 'Calming'],
-    year: 2023,
-    client: 'Serenity Wellness'
+    tags: ['Real Estate', 'Airbnb', 'Marketing', 'Property Flyers'],
+    year: 2025,
+    client: 'Brb Homes'
   },
   {
     id: '7',
-    title: 'Food Magazine Layout',
-    description: 'Editorial design for a premium food magazine featuring modern typography and stunning food photography layouts.',
-    category: 'print',
-    image: 'https://images.unsplash.com/photo-1586953208448-b95a79798f07?w=600&h=400&fit=crop',
-    images: [
-      'https://images.unsplash.com/photo-1586953208448-b95a79798f07?w=800&h=600&fit=crop',
-      'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&h=600&fit=crop',
-      'https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=800&h=600&fit=crop'
-    ],
-    tags: ['Editorial', 'Magazine', 'Typography', 'Food'],
-    year: 2023,
-    client: 'Gourmet Monthly'
-  },
-  {
-    id: '8',
-    title: 'Character Design Series',
-    description: 'Whimsical character illustrations for a children\'s book series featuring diverse characters and vibrant colors.',
-    category: 'illustration',
-    image: 'https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=600&h=400&fit=crop',
-    images: [
-      'https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=800&h=600&fit=crop',
-      'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800&h=600&fit=crop',
-      'https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=800&h=600&fit=crop'
-    ],
-    tags: ['Character Design', 'Children\'s Book', 'Whimsical', 'Colorful'],
-    year: 2024,
-    client: 'Little Adventures Publishing'
-  },
-  {
-    id: '9',
-    title: 'Luxury Cosmetics Packaging',
-    description: 'Elegant packaging design for a luxury cosmetics line emphasizing premium materials and sophisticated aesthetics.',
-    category: 'packaging',
-    image: 'https://images.unsplash.com/photo-1587734195503-904fca47e0d9?w=600&h=400&fit=crop',
-    images: [
-      'https://images.unsplash.com/photo-1587734195503-904fca47e0d9?w=800&h=600&fit=crop',
-      'https://images.unsplash.com/photo-1610889556528-9a770e32642f?w=800&h=600&fit=crop',
-      'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=800&h=600&fit=crop'
-    ],
-    tags: ['Luxury', 'Cosmetics', 'Premium', 'Elegant'],
-    year: 2024,
-    client: 'Lumière Beauty'
-  },
-  {
-    id: '10',
-    title: 'Corporate Event Flyer',
-    description: 'Eye-catching flyer design for corporate events with modern typography and engaging visuals.',
-    category: 'flyers',
+    title: 'Highlands SDA Church Event Materials',
+    description: 'I created posters and promotional materials for various church events and programs at Highlands SDA Church. The designs help communicate event details clearly and attractively to church members and visitors.',
+    category: 'graphics-design',
     image: '/images/flyer-placeholder.jpg',
     images: [
-      '/images/flyer-placeholder.jpg'
+      '/images/flyer-placeholder.jpg',
+      '/images/certificate-placeholder.jpg',
+      '/images/logo-placeholder.jpg'
     ],
-    tags: ['Flyer Design', 'Corporate', 'Events'],
-    year: 2025,
-    client: 'Ongora Justine ICT Merryland High School'
-  },
-  {
-    id: '11',
-    title: 'Brb Homes Real Estate Flyer',
-    description: 'Professional flyer design for Airbnb property marketing with attractive visuals and clear information.',
-    category: 'flyers',
-    image: '/images/flyer-placeholder.jpg',
-    images: [
-      '/images/flyer-placeholder.jpg'
-    ],
-    tags: ['Real Estate', 'Airbnb', 'Marketing'],
-    year: 2025,
-    client: 'Brb Homes'
+    tags: ['Church Events', 'Event Posters', 'SDA Church', 'Religious Materials'],
+    year: 2024,
+    client: 'Highlands SDA Church'
   }
 ]

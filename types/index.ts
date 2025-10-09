@@ -11,7 +11,7 @@ export interface Project {
   url?: string;
 }
 
-export type ProjectCategory = 'branding' | 'web-design' | 'print' | 'illustration' | 'packaging' | 'flyers' | 'all';
+export type ProjectCategory = 'web-development' | 'graphics-design' | 'branding' | 'web-design' | 'print' | 'illustration' | 'packaging' | 'flyers' | 'all';
 
 export interface ContactForm {
   name: string;

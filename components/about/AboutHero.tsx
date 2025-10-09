@@ -6,7 +6,7 @@ import { Download, MapPin, Calendar } from 'lucide-react'
 
 export default function AboutHero() {
   return (
-    <section className="pt-24 pb-16 bg-gradient-to-br from-white via-accent-50 to-primary-50">
+    <section className="pt-24 pb-16 bg-gradient-to-br from-white via-leetec-50 to-navy-50">
       <div className="container-max section-padding">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           {/* Content */}
@@ -34,10 +34,9 @@ export default function AboutHero() {
                 transition={{ duration: 0.6, delay: 0.4 }}
                 className="text-xl text-navy-700 leading-relaxed"
               >
-                I&apos;m a passionate graphic designer with over 5 years of experience 
-                creating compelling visual stories that connect brands with their audiences. 
-                My approach combines strategic thinking with creative execution to deliver 
-                designs that not only look beautiful but also drive results.
+                I love building websites and creating graphics that help people and businesses succeed. 
+                With experience in modern web technologies and design tools, I create solutions that 
+                work well and look great. I believe good design makes technology more useful and accessible.
               </motion.p>
             </div>
 
@@ -49,11 +48,11 @@ export default function AboutHero() {
               className="grid grid-cols-1 sm:grid-cols-2 gap-4"
             >
               <div className="flex items-center gap-3 text-navy-600">
-                <MapPin className="w-5 h-5 text-electric-500" />
+                <MapPin className="w-5 h-5 text-leetec-500" />
                 <span>Based in Harare Zimbabwe</span>
               </div>
               <div className="flex items-center gap-3 text-navy-600">
-                <Calendar className="w-5 h-5 text-electric-500" />
+                <Calendar className="w-5 h-5 text-leetec-500" />
                 <span>5+ Years Experience</span>
               </div>
             </motion.div>
@@ -93,14 +92,14 @@ export default function AboutHero() {
                 <div className="absolute inset-0 bg-gradient-to-t from-navy-900/50 via-transparent to-transparent"></div>
                 <div className="absolute bottom-6 left-6 text-white">
                   <h3 className="text-2xl font-display font-bold mb-1">Leone Chirodza</h3>
-                  <p className="text-lg font-medium opacity-90">Graphic Designer</p>
+                  <p className="text-lg font-medium opacity-90">Full-Stack Developer</p>
                 </div>
               </div>
             </div>
             
             {/* Decorative Elements */}
-            <div className="absolute -top-6 -right-6 w-24 h-24 bg-accent-400 rounded-full opacity-30 animate-float"></div>
-            <div className="absolute -bottom-6 -left-6 w-32 h-32 bg-primary-400 rounded-full opacity-30 animate-float" style={{ animationDelay: '2s' }}></div>
+            <div className="absolute -top-6 -right-6 w-24 h-24 bg-leetec-400 rounded-full opacity-30 animate-float"></div>
+            <div className="absolute -bottom-6 -left-6 w-32 h-32 bg-navy-400 rounded-full opacity-30 animate-float" style={{ animationDelay: '2s' }}></div>
           </motion.div>
         </div>
       </div>
