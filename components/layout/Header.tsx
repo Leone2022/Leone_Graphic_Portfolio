@@ -32,15 +32,15 @@ export default function Header() {
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
           isScrolled
             ? 'bg-white/95 backdrop-blur-md shadow-lg'
-            : 'bg-transparent'
+            : 'bg-white/90 backdrop-blur-sm'
         }`}
       >
-        <nav className="container-max px-4 sm:px-6 lg:px-8 py-4">
+        <nav className="container-max px-4 sm:px-6 lg:px-8 py-3">
           <div className="flex items-center justify-between">
             {/* Logo */}
             <Link
               href="/"
-              className="text-xl sm:text-2xl font-display font-bold gradient-text hover:scale-105 transition-transform duration-300"
+              className="text-lg sm:text-xl font-display font-bold gradient-text hover:scale-105 transition-transform duration-300"
             >
               Leone Chirodza
             </Link>
@@ -79,36 +79,36 @@ export default function Header() {
         <div className="fixed inset-0 z-40 md:hidden">
           {/* Backdrop */}
           <div 
-            className="fixed inset-0 bg-black bg-opacity-50"
+            className="fixed inset-0 bg-black bg-opacity-30"
             onClick={() => setIsOpen(false)}
           ></div>
           
           {/* Mobile Menu */}
-          <div className="fixed top-0 right-0 h-full w-64 bg-white shadow-xl transform transition-transform duration-300 ease-in-out">
+          <div className="fixed top-0 right-0 h-full w-72 bg-white shadow-2xl transform transition-transform duration-300 ease-in-out">
             <div className="flex flex-col h-full">
               {/* Header */}
-              <div className="flex items-center justify-between p-4 border-b border-navy-100">
-                <span className="text-lg font-semibold text-navy-900">Menu</span>
+              <div className="flex items-center justify-between p-4 bg-leetec-500 text-white">
+                <span className="text-lg font-semibold">Menu</span>
                 <button
                   onClick={() => setIsOpen(false)}
-                  className="p-2 text-navy-900 hover:text-leetec-500 transition-colors duration-300"
+                  className="p-2 text-white hover:text-leetec-100 transition-colors duration-300"
                 >
                   <X size={24} />
                 </button>
               </div>
               
               {/* Navigation Links */}
-              <nav className="flex-1 p-4">
-                <div className="space-y-4">
+              <nav className="flex-1 p-4 bg-white">
+                <div className="space-y-2">
                   {navigation.map((item) => (
                     <Link
                       key={item.name}
                       href={item.href}
                       onClick={() => setIsOpen(false)}
-                      className={`block py-3 px-4 rounded-lg font-medium transition-colors duration-300 ${
+                      className={`block py-4 px-4 rounded-lg font-medium transition-all duration-300 border-l-4 ${
                         pathname === item.href
-                          ? 'text-leetec-500 bg-leetec-50'
-                          : 'text-navy-900 hover:text-leetec-500 hover:bg-leetec-50'
+                          ? 'text-leetec-600 bg-leetec-50 border-leetec-500'
+                          : 'text-navy-900 hover:text-leetec-600 hover:bg-leetec-50 border-transparent hover:border-leetec-300'
                       }`}
                     >
                       {item.name}
@@ -118,9 +118,9 @@ export default function Header() {
               </nav>
               
               {/* Footer */}
-              <div className="p-4 border-t border-navy-100">
+              <div className="p-4 bg-navy-50 border-t border-navy-100">
                 <p className="text-sm text-navy-600 text-center">
-                  Leone Chirodza
+                  Full-Stack Web & Graphics Designer
                 </p>
               </div>
             </div>

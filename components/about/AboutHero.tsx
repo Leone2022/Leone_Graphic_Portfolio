@@ -63,7 +63,7 @@ export default function AboutHero() {
               transition={{ duration: 0.6, delay: 0.8 }}
             >
               <a 
-                href="/resume/CHIRODZA LEONE-softwareeng (4).pdf" 
+                href="/resume/leone-chirodza-resume.pdf" 
                 download="Leone-Chirodza-Resume.pdf"
                 className="btn-primary inline-flex items-center gap-2"
               >

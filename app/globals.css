@@ -11,6 +11,13 @@
   
   body {
     @apply bg-white text-navy-900 font-sans;
+    padding-top: 80px; /* Add space for fixed header */
+  }
+  
+  @media (min-width: 768px) {
+    body {
+      padding-top: 0; /* Remove padding on desktop */
+    }
   }
 }
 
