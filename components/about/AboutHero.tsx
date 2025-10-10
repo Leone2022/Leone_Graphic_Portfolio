@@ -62,10 +62,14 @@ export default function AboutHero() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.8 }}
             >
-              <button className="btn-primary inline-flex items-center gap-2">
+              <a 
+                href="/resume/leone-chirodza-resume.pdf" 
+                download="Leone-Chirodza-Resume.pdf"
+                className="btn-primary inline-flex items-center gap-2"
+              >
                 <Download size={20} />
                 Download Resume
-              </button>
+              </a>
             </motion.div>
           </motion.div>
 

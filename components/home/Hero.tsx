@@ -68,10 +68,14 @@ export default function Hero() {
                 <ArrowRight size={20} />
               </Link>
               
-              <button className="btn-outline inline-flex items-center gap-2">
+              <a 
+                href="/resume/leone-chirodza-resume.pdf" 
+                download="Leone-Chirodza-Resume.pdf"
+                className="btn-outline inline-flex items-center gap-2"
+              >
                 <Download size={20} />
                 Download Resume
-              </button>
+              </a>
             </motion.div>
 
             {/* Stats */}
