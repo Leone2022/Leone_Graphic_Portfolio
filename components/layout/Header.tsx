@@ -3,7 +3,7 @@
 import { useState, useEffect } from 'react'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
-import { Menu, X } from 'lucide-react'
+import { Menu, X, Github, Linkedin } from 'lucide-react'
 import { NavigationItem } from '@/types'
 
 const navigation: NavigationItem[] = [
@@ -46,7 +46,7 @@ export default function Header() {
             </Link>
 
             {/* Desktop Navigation */}
-            <div className="hidden md:flex items-center space-x-8">
+            <div className="hidden md:flex items-center space-x-6">
               {navigation.map((item) => (
                 <Link
                   key={item.name}
@@ -60,6 +60,28 @@ export default function Header() {
                   {item.name}
                 </Link>
               ))}
+              
+              {/* Social Links */}
+              <div className="flex items-center space-x-4 ml-4 pl-4 border-l border-navy-200">
+                <a
+                  href="https://github.com/Leone2022"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-navy-600 hover:text-leetec-500 transition-colors duration-300"
+                  aria-label="GitHub Profile"
+                >
+                  <Github size={20} />
+                </a>
+                <a
+                  href="https://linkedin.com/in/leone-chirodza"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-navy-600 hover:text-leetec-500 transition-colors duration-300"
+                  aria-label="LinkedIn Profile"
+                >
+                  <Linkedin size={20} />
+                </a>
+              </div>
             </div>
 
             {/* Mobile menu button */}

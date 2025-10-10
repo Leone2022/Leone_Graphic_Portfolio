@@ -39,10 +39,21 @@ export default function Hero() {
                 transition={{ duration: 0.6, delay: 0.4 }}
                 className="text-4xl md:text-6xl lg:text-7xl font-display font-bold leading-tight"
               >
-                <span className="text-leetec-500">Full-Stack Web</span>
-                <br />
-                <span className="text-navy-900">& Graphics Designer</span>
+                <span className="text-leetec-500">Full-Stack Developer</span>
               </motion.h1>
+              
+              <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6, delay: 0.5 }}
+                className="flex flex-wrap gap-2 mb-4"
+              >
+                <span className="bg-leetec-100 text-leetec-700 px-3 py-1 rounded-full text-sm font-medium">React</span>
+                <span className="bg-leetec-100 text-leetec-700 px-3 py-1 rounded-full text-sm font-medium">TypeScript</span>
+                <span className="bg-leetec-100 text-leetec-700 px-3 py-1 rounded-full text-sm font-medium">C#/.NET</span>
+                <span className="bg-leetec-100 text-leetec-700 px-3 py-1 rounded-full text-sm font-medium">PHP</span>
+                <span className="bg-leetec-100 text-leetec-700 px-3 py-1 rounded-full text-sm font-medium">SQL</span>
+              </motion.div>
               
               <motion.p
                 initial={{ opacity: 0, y: 20 }}
@@ -50,10 +61,7 @@ export default function Hero() {
                 transition={{ duration: 0.6, delay: 0.6 }}
                 className="text-xl text-navy-700 leading-relaxed max-w-2xl"
               >
-                I build websites and create graphics that help businesses grow. 
-                With experience in React, TypeScript, C#/ASP.NET, and PHP, I make 
-                websites that work well and look great. I also design logos, flyers, 
-                and marketing materials that catch people's attention.
+                I develop scalable web applications using modern technologies. Recent projects include a university hostel management system handling 500+ students, a React dashboard that reduced data processing time by 40%, and production-ready applications serving real users. I also create compelling graphics and branding materials.
               </motion.p>
             </div>
 
@@ -74,8 +82,20 @@ export default function Hero() {
                 className="btn-outline inline-flex items-center gap-2"
               >
                 <Download size={20} />
-                Download Resume
+                Download Resume (PDF)
               </a>
+            </motion.div>
+
+            {/* Contact Info */}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.9 }}
+              className="pt-4"
+            >
+              <p className="text-navy-600 text-lg">
+                📧 <a href="mailto:leonechirodza@gmail.com" className="text-leetec-600 hover:text-leetec-700 transition-colors">leonechirodza@gmail.com</a>
+              </p>
             </motion.div>
 
             {/* Stats */}
@@ -94,8 +114,8 @@ export default function Hero() {
                 <div className="text-sm text-navy-600">GPA (BSc SE)</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-navy-900">5+</div>
-                <div className="text-sm text-navy-600">Technologies</div>
+                <div className="text-3xl font-bold text-navy-900">500+</div>
+                <div className="text-sm text-navy-600">Users Served</div>
               </div>
             </motion.div>
           </motion.div>
