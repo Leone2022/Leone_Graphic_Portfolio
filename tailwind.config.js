@@ -22,17 +22,17 @@ module.exports = {
           950: '#020617',
         },
         'leetec': {
-          50: '#eff6ff',
-          100: '#dbeafe',
-          200: '#bfdbfe',
-          300: '#93c5fd',
-          400: '#60a5fa',
-          500: '#3b82f6', // More vibrant blue (accent)
-          600: '#2563eb', // Stronger blue
-          700: '#1d4ed8', // Darker blue
-          800: '#1e40af', // Very dark blue
-          900: '#1e3a8a', // Darkest blue (primary)
-          950: '#172554',
+          50: '#f0f9ff',
+          100: '#e0f2fe',
+          200: '#bae6fd',
+          300: '#7dd3fc',
+          400: '#38bdf8',
+          500: '#0ea5e9', // Jarlso-style vibrant blue (accent)
+          600: '#0284c7', // Stronger blue like Jarlso
+          700: '#0369a1', // Darker blue
+          800: '#075985', // Very dark blue
+          900: '#0c4a6e', // Darkest blue (primary)
+          950: '#082f49',
         },
         'electric': {
           50: '#f0f9ff',
