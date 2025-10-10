@@ -49,7 +49,9 @@ export default function Hero() {
                 className="flex flex-wrap gap-2 mb-4"
               >
                 <span className="bg-leetec-100 text-leetec-700 px-3 py-1 rounded-full text-sm font-medium">React</span>
+                <span className="bg-leetec-100 text-leetec-700 px-3 py-1 rounded-full text-sm font-medium">Next.js</span>
                 <span className="bg-leetec-100 text-leetec-700 px-3 py-1 rounded-full text-sm font-medium">TypeScript</span>
+                <span className="bg-leetec-100 text-leetec-700 px-3 py-1 rounded-full text-sm font-medium">HTML/CSS</span>
                 <span className="bg-leetec-100 text-leetec-700 px-3 py-1 rounded-full text-sm font-medium">C#/.NET</span>
                 <span className="bg-leetec-100 text-leetec-700 px-3 py-1 rounded-full text-sm font-medium">PHP</span>
                 <span className="bg-leetec-100 text-leetec-700 px-3 py-1 rounded-full text-sm font-medium">SQL</span>
@@ -91,10 +93,13 @@ export default function Hero() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.9 }}
-              className="pt-4"
+              className="pt-4 flex flex-col sm:flex-row gap-4"
             >
               <p className="text-navy-600 text-lg">
                 📧 <a href="mailto:leonechirodza@gmail.com" className="text-leetec-600 hover:text-leetec-700 transition-colors">leonechirodza@gmail.com</a>
+              </p>
+              <p className="text-navy-600 text-lg">
+                💻 <a href="https://github.com/Leone2022" target="_blank" rel="noopener noreferrer" className="text-leetec-600 hover:text-leetec-700 transition-colors">github.com/Leone2022</a>
               </p>
             </motion.div>
 
