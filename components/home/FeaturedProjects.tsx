@@ -33,7 +33,7 @@ const featuredProjects = [
     image: '/images/melfort-committee-app.jpg',
     technologies: ['React', 'TypeScript', 'Vercel'],
     githubUrl: 'https://github.com/Leone2022/melfort-committee-app',
-    liveUrl: 'https://melfort-committee-5n1gzvdby-leones-projects-21d2c9cc.vercel.app/',
+    liveUrl: 'https://melfort-committee-rdlwz4twe-leones-projects-21d2c9cc.vercel.app/',
     category: 'Frontend Development'
   }
 ]

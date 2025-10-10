@@ -9,6 +9,8 @@ import { projects } from '@/data/projects'
 
 const categories: { label: string; value: ProjectCategory }[] = [
   { label: 'All Work', value: 'all' },
+  { label: 'Web Development', value: 'web-development' },
+  { label: 'Graphics Design', value: 'graphics-design' },
   { label: 'Branding', value: 'branding' },
   { label: 'Web Design', value: 'web-design' },
   { label: 'Print', value: 'print' },
@@ -41,7 +43,7 @@ export default function PortfolioGallery() {
               onClick={() => setActiveCategory(category.value)}
               className={`px-6 py-3 rounded-full font-medium transition-all duration-300 ${
                 activeCategory === category.value
-                  ? 'bg-canva-500 text-white shadow-lg'
+                  ? 'bg-leetec-500 text-white shadow-lg'
                   : 'bg-navy-50 text-navy-700 hover:bg-navy-100'
               }`}
             >

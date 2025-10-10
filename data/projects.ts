@@ -47,7 +47,7 @@ export const projects: Project[] = [
     tags: ['React', 'TypeScript', 'Event Management', 'Church App'],
     year: 2024,
     client: 'Melfort Camp Meeting',
-    url: 'https://melfort-committee-5n1gzvdby-leones-projects-21d2c9cc.vercel.app/'
+    url: 'https://melfort-committee-rdlwz4twe-leones-projects-21d2c9cc.vercel.app/'
   },
   {
     id: '4',
