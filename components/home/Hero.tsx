@@ -69,7 +69,7 @@ export default function Hero() {
               </Link>
               
               <a 
-                href="/resume/leone-chirodza-resume.pdf" 
+                href="/resume/CHIRODZA LEONE-softwareeng (4).pdf" 
                 download="Leone-Chirodza-Resume.pdf"
                 className="btn-outline inline-flex items-center gap-2"
               >
